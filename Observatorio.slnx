@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Observatorio/ObservatorioWeb.csproj" />
+  <Project Path="ObservatorioAPI/ObservatorioAPI.csproj" />
+</Solution>
