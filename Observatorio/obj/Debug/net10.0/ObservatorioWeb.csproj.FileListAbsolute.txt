@@ -97,9 +97,10 @@ C:\Users\tabor\Desktop\Observatorio\Observatorio\obj\Debug\net10.0\ObservatorioW
 C:\Users\tabor\Desktop\Observatorio\Observatorio\obj\Debug\net10.0\ref\ObservatorioWeb.dll
 C:\Users\tabor\Desktop\Observatorio\Observatorio\obj\Debug\net10.0\compressed\klg24wro1t-{0}-mntdqcrfuy-mntdqcrfuy.gz
 C:\Users\tabor\Desktop\Observatorio\Observatorio\obj\Debug\net10.0\compressed\01z9ohie4l-{0}-jzqgpw2vzv-jzqgpw2vzv.gz
-C:\Users\tabor\Desktop\Observatorio\Observatorio\obj\Debug\net10.0\compressed\fblza2ns0n-{0}-rjwesbnm2s-rjwesbnm2s.gz
 C:\Users\tabor\Desktop\Observatorio\Observatorio\obj\Debug\net10.0\compressed\2g6z2va3rt-{0}-pp23xoqday-pp23xoqday.gz
 C:\Users\tabor\Desktop\Observatorio\Observatorio\obj\Debug\net10.0\compressed\pj4vc1emin-{0}-zf254suvv3-zf254suvv3.gz
 C:\Users\tabor\Desktop\Observatorio\Observatorio\obj\Debug\net10.0\compressed\5y6gcil2wd-{0}-2s5q7tw0vi-2s5q7tw0vi.gz
 C:\Users\tabor\Desktop\Observatorio\Observatorio\obj\Debug\net10.0\compressed\hr959zmx6w-{0}-cl93tj91vl-cl93tj91vl.gz
 C:\Users\tabor\Desktop\Observatorio\Observatorio\obj\Debug\net10.0\compressed\9y5cf8og0b-{0}-3y8m7uxm6z-3y8m7uxm6z.gz
+C:\Users\tabor\Desktop\Observatorio\Observatorio\obj\Debug\net10.0\ObservatorioWeb.sourcelink.json
+C:\Users\tabor\Desktop\Observatorio\Observatorio\obj\Debug\net10.0\compressed\fblza2ns0n-{0}-i761ua8mcq-i761ua8mcq.gz
