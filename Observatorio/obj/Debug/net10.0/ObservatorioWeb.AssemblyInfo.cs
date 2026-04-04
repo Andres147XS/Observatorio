@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ObservatorioWeb")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0718ed901cf3c6c97cdf3f49196c6265f4411819")]
 [assembly: System.Reflection.AssemblyProductAttribute("ObservatorioWeb")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ObservatorioWeb")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
