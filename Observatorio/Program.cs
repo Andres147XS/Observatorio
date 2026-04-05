@@ -1,7 +1,10 @@
+using Observatorio.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+builder.Services.AddScoped<EstadoService>();
 
 var app = builder.Build();
 

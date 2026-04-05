@@ -17,7 +17,7 @@ public class EstadoService
     {
         Abierto = false, // Corregido 'False' a 'false'
         Temperatura = "—",
-        Humedad = "—",
+        Nubosidad = "—",
         Condicion = "—",
         Motivo = motivo,
         UltimaActualizacionTexto = "—"
