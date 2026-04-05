@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "LyJYUnnYd78=",
+  "dgSpecHash": "uiGIaFo8oAg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\tabor\\Desktop\\Observatorio\\ObservatorioAPI\\ObservatorioAPI.csproj",
+  "projectFilePath": "C:\\Visual Code\\Proyecto observatorio amor\\Observatorio\\ObservatorioAPI\\ObservatorioAPI.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\tabor\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.5\\microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
-    "C:\\Users\\tabor\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+    "C:\\Users\\Esteb\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.5\\microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "C:\\Users\\Esteb\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
   ],
   "logs": []
 }

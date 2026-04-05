@@ -83,31 +83,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\tabor\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\Esteb\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\tabor\\Desktop\\Observatorio\\ObservatorioAPI\\ObservatorioAPI.csproj",
+      "projectUniqueName": "C:\\Visual Code\\Proyecto observatorio amor\\Observatorio\\ObservatorioAPI\\ObservatorioAPI.csproj",
       "projectName": "ObservatorioAPI",
-      "projectPath": "C:\\Users\\tabor\\Desktop\\Observatorio\\ObservatorioAPI\\ObservatorioAPI.csproj",
-      "packagesPath": "C:\\Users\\tabor\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\tabor\\Desktop\\Observatorio\\ObservatorioAPI\\obj\\",
+      "projectPath": "C:\\Visual Code\\Proyecto observatorio amor\\Observatorio\\ObservatorioAPI\\ObservatorioAPI.csproj",
+      "packagesPath": "C:\\Users\\Esteb\\.nuget\\packages\\",
+      "outputPath": "C:\\Visual Code\\Proyecto observatorio amor\\Observatorio\\ObservatorioAPI\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\tabor\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "C:\\Users\\Esteb\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
