@@ -1,0 +1,6 @@
+@ObservatorioITM.API_HostAddress = http://localhost:5009
+
+GET {{ObservatorioITM.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
