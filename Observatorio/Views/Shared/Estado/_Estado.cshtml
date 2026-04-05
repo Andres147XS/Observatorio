@@ -1,0 +1,94 @@
+@using Observatorio.Services
+@inject EstadoService EstadoService
+
+@{
+    var estado = await EstadoService.ObtenerAsync();
+}
+
+<div class="d-flex flex-column align-items-center justify-content-center w-100 text-white estado-container">
+    <div class="estado-wrapper">
+        <!-- Header Section -->
+        <div class="text-center mb-5">
+            <h2 class="text-uppercase mb-2 fw-light estado-header-title">Estado del Observatorio</h2>
+            <p class="text-white-50 estado-header-subtitle">Resumen operativo y condiciones en tiempo casi real</p>
+        </div>
+
+        <!-- Cards Section -->
+        <div class="row g-4 align-items-stretch">
+            <!-- Card 1: Clima actual -->
+            <div class="col-lg-6">
+                <div class="card h-100 bg-transparent estado-card">
+                    <div class="card-body p-4 d-flex flex-column text-start">
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="me-3 d-flex justify-content-center align-items-center estado-icon-wrapper">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="estado-icon-clima"><path d="M17.5 19c2.5 0 4.5-2 4.5-4.5a4.5 4.5 0 0 0-4-4.47 7.5 7.5 0 1 0-11.43 5.47A3.5 3.5 0 0 0 9 21h8.5Z"/></svg>
+                            </div>
+                            <div>
+                                <h5 class="mb-0 text-white estado-card-title">Clima actual</h5>
+                                <small class="text-white-50 estado-card-subtitle">Campus ITM - Fraternidad</small>
+                            </div>
+                        </div>
+                        
+                        <div class="flex-grow-1 d-flex flex-column justify-content-center pb-4">
+                            <h2 class="display-3 fw-bold mb-0 text-white estado-temp">@estado.Temperatura</h2>
+                            <p class="fs-5 mb-4 estado-condicion">@estado.Condicion</p>
+                            
+                            <div class="row w-100 mt-2">
+                                <div class="col-6">
+                                    <small class="text-uppercase text-white-50 d-block mb-1 estado-label">Nubosidad</small>
+                                    <p class="mb-0 text-white fw-medium">@estado.Nubosidad</p>
+                                </div>
+                                <div class="col-6">
+                                    <small class="text-uppercase text-white-50 d-block mb-1 estado-label">Viento</small>
+                                    <p class="mb-0 text-white fw-medium">@estado.Viento @estado.VientoDireccion</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-3 estado-footer">
+                            <small class="text-white-50 estado-footer-text">actualizado @DateTime.Now.ToString("g")</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Apertura al público -->
+            <div class="col-lg-6">
+                <div class="card h-100 bg-transparent estado-card">
+                    <div class="card-body p-4 d-flex flex-column text-start">
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="me-3 d-flex justify-content-center align-items-center estado-icon-wrapper">
+                                @if(estado.Abierto) {
+                                    <div style="width: 14px; height: 14px; border-radius: 50%; background-color: #69f0ae; box-shadow: 0 0 12px rgba(105, 240, 174, 0.6);"></div>
+                                } else {
+                                    <div style="width: 14px; height: 14px; border-radius: 50%; background-color: #ff5252; box-shadow: 0 0 12px rgba(255, 82, 82, 0.6);"></div>
+                                }
+                            </div>
+                            <div>
+                                <h5 class="mb-0 text-white estado-card-title">Apertura al público</h5>
+                                <small class="text-white-50 estado-card-subtitle">Política y avisos del día</small>
+                            </div>
+                        </div>
+
+                        <div class="flex-grow-1">
+                            @if(estado.Abierto) {
+                                <div class="d-inline-block px-3 py-1 mb-3 rounded-pill estado-badge-abierto">ABIERTO</div>
+                            } else {
+                                <div class="d-inline-block px-3 py-1 mb-3 rounded-pill estado-badge-cerrado">CERRADO</div>
+                            }
+                            
+                            <div>
+                                <small class="d-block text-uppercase text-white-50 mb-1 estado-label">Motivo del estado</small>
+                                <p class="text-white mb-0 estado-text-motivo">@estado.Motivo</p>
+                            </div>
+                            <div class="mb-4">
+                                <small class="d-block text-uppercase text-white-50 mb-1 estado-label">Última actualización</small>
+                                <span class="text-white estado-text-value">@estado.UltimaActualizacionTexto</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

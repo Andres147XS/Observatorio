@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="~/css/bootstrap.min.css">
         <link rel="stylesheet" href="~/css/slick.css" type="text/css" />
         <link rel="stylesheet" href="~/css/templatemo-style.css">
+        <link rel="stylesheet" href="~/css/estado.css">
     <!--
     
 TemplateMo 560 Astro Motion
@@ -40,7 +41,7 @@ https://templatemo.com/tm-560-astro-motion
                                     </li>
                                     <li class="nav-item">
                                         <div class="circle"></div>
-                                        <a class="nav-link" href="#0" data-no="2">Datos</a>
+                                        <a class="nav-link" href="#0" data-no="2">Estado</a>
                                     </li>
                                     <li class="nav-item">
                                         <div class="circle"></div>
@@ -75,16 +76,9 @@ https://templatemo.com/tm-560-astro-motion
                         </div>
                     </div>
                 </li>
-                <!-- Datos -->
-                <li data-page-no="2" class="px-3">
-                    <div class="page-width-1 page-left">
-                        <div class="tm-bg-dark content-pad">
-                            <h2 class="mb-4">Temperatura:</h2>
-                            <h2 class="mb-4">Probabilidad de lluvia:</h2>
-                            <h2 class="mb-4">Humedad:</h2>
-                            <h2 class="mb-4">Clima:</h2>
-                        </div>
-                    </div>
+                <!-- Estado -->
+                <li data-page-no="2" class="px-3 w-100 d-flex justify-content-center align-items-center">
+                    @await Html.PartialAsync("~/Views/Shared/Estado/_Estado.cshtml")
                 </li>
                 <!-- Eventos -->
                 <li data-page-no="3" class="px-3">

@@ -209,3 +209,4 @@ C:\Visual Code\Proyecto observatorio amor\Observatorio\Observatorio\obj\Debug\ne
 C:\Visual Code\Proyecto observatorio amor\Observatorio\Observatorio\obj\Debug\net10.0\ObservatorioWeb.pdb
 C:\Visual Code\Proyecto observatorio amor\Observatorio\Observatorio\obj\Debug\net10.0\ObservatorioWeb.genruntimeconfig.cache
 C:\Visual Code\Proyecto observatorio amor\Observatorio\Observatorio\obj\Debug\net10.0\ref\ObservatorioWeb.dll
+C:\Visual Code\Proyecto observatorio amor\Observatorio\Observatorio\obj\Debug\net10.0\compressed\451mihmmsi-{0}-fj64yys7ig-fj64yys7ig.gz
